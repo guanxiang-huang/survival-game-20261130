@@ -1,6 +1,8 @@
 # FERNVALE — Survive Five Nights
 
 [![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/guanxiang-huang/survival-game-20261130/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/guanxiang-huang/survival-game-20261130/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 FERNVALE is a complete, original 2D survival game for make.fun's "Make the best survival game" bounty (`best-survival-game-20261130-2200`). Wren the castaway wakes on a wild isle: gather wood, stone, berries and fiber by day, build a campfire and spike fences before nightfall, cook hearty meals — and when the Nightfangs hunt after dark, hold the firelight. Survive five nights and the isle is yours.
 
